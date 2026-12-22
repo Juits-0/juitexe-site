@@ -1,0 +1,10 @@
+{
+    "loader":  "Web.loader.js",
+    "data":  "Web.data.unityweb",
+    "framework":  "Web.framework.js.unityweb",
+    "code":  "Web.wasm.unityweb",
+    "product":  "DROWNED CALL",
+    "company":  "JUIT",
+    "version":  "2026-12-15 19:58",
+    "boyutMB":  29
+}
