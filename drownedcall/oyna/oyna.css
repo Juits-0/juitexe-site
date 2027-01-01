@@ -1,0 +1,7 @@
+html, body { margin: 0; block-size: 100%; background: #000; color: #d7ddd2; font: 500 14px ui-monospace, Consolas, monospace; overflow: hidden; }
+main { position: relative; block-size: 100%; }
+#oyun { display: block; inline-size: 100%; block-size: 100%; background: #000; }
+#oyun:focus { outline: none; }
+.yukleme { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; background: #04090a; letter-spacing: .12em; }
+.yukleme[hidden] { display: none; }
+.yukleme__cubuk { inline-size: min(60vw, 320px); accent-color: #e7b155; }

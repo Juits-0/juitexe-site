@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Yalnız bu sayfa (oynatıcı) Unity Web için gevşek: wasm derleme ve sıkıştırma yedeğinin ürettiği blob: betik/worker.
+       Sitenin geri kalanının CSP'si değişmez. frame-ancestors meta'da geçersiz olduğu için yazılmaz. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob: 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' data: blob:; media-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <title>Oyna | JUIT</title>
+  <link rel="stylesheet" href="oyna.css">
+  <script src="oyna.js" defer></script>
+</head>
+<body>
+  <main>
+    <canvas id="oyun" tabindex="-1" aria-label="Oyun ekranı"></canvas>
+    <div class="yukleme" role="status">
+      <p class="yukleme__yazi">Gemi yükleniyor…</p>
+      <progress class="yukleme__cubuk" max="100" value="0">0%</progress>
+    </div>
+  </main>
+</body>
+</html>
